@@ -15,3 +15,16 @@ This results in multiple petabytes of data per month, consumed by data scientist
 </body>
 </html>
 
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Aspect | Application to Telecom Use Case
+-- | --
+Volume | CDRs and 5G telemetry can reach petabytes/month. You must use Delta Lake + Parquet to store efficiently.
+Velocity | Real-time monitoring of dropped calls and outages via streaming ingestion (e.g., Apache Kafka or Kinesis + Structured Streaming).
+Variety | JSON logs, CSV batch CDRs, Protobuf IoT packets. Schema evolution support (Delta Lake) is essential.
+Design Implication | Use Bronze-Silver-Gold architecture to separate raw, cleansed, and business-ready data.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
